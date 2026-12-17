@@ -1,0 +1,7 @@
+conjunto,imagens,com_dano,sem_dano,caixas,caixas_Dent,%_do_total_Dent,caixas_Hole,%_do_total_Hole,caixas_Rust,%_do_total_Rust
+train,310,310,0,1747,703,68.1,312,60.2,732,67.0
+train_bg10,310,310,0,1747,703,68.1,312,60.2,732,67.0
+train_bgall,310,310,0,1747,703,68.1,312,60.2,732,67.0
+val,64,64,0,402,173,16.8,91,17.6,138,12.6
+test,68,68,0,494,156,15.1,115,22.2,223,20.4
+test_dmg,68,68,0,494,156,15.1,115,22.2,223,20.4

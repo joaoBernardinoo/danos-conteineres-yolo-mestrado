@@ -1,0 +1,17 @@
+pycocotools
+imagehash
+matplotlib
+seaborn
+pandas
+scipy
+pyyaml
+tqdm
+opencv-python
+pillow
+timm
+einops
+psutil
+requests
+huggingface_hub
+py-cpuinfo
+ultralytics-thop

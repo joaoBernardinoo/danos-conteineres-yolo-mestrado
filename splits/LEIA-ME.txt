@@ -1,0 +1,3 @@
+Split gerado com seed=42, proporções (0.7, 0.15, 0.15), estratificação iterativa.
+Duplicatas excluídas: 89. Imagens sem dano em val/test: 1:1 com as imagens com dano.
+train_bg10: 0 imagens sem dano (10% do treino). train_bgall: 0 imagens sem dano.

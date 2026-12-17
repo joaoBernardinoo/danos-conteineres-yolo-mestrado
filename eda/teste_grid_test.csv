@@ -1,0 +1,3 @@
+S,B,imagens,caixas,caixas_perdidas,%_perdidas,teto_recall_%,%_imagens_com_perda,perdidas_por_classe_diferente,perdidas_por_excesso,%_perdidas_Dent,%_perdidas_Hole,%_perdidas_Rust,modo,%_perdidas_perm_media,%_perdidas_Dent_perm_media,%_perdidas_Hole_perm_media,%_perdidas_Rust_perm_media
+7,1,68,494,161,32.6,67.4,35.3,70,91,32.1,36.5,30.9,arquivo_B1,32.6,29.9,31.5,35.0
+7,2,68,494,100,20.2,79.8,27.9,70,30,21.2,30.4,14.3,arquivo_B2,20.5,20.0,23.9,19.1

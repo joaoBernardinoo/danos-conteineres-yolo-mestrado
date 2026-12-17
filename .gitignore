@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+repos/
+runs/
+pesos/
+dados/
+*.pt
+*.pth
